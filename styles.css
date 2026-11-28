@@ -1064,3 +1064,19 @@ code { background: #10200c; color: #a5ff8a; }
   -webkit-line-clamp: unset;
   line-clamp: unset;
 }
+
+
+/* Custom uploaded emblem for the header brand. The hero solar-system N is untouched. */
+.brand-mark {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+@media (max-width: 680px) {
+  .brand-mark { width: 36px; height: 36px; }
+}
