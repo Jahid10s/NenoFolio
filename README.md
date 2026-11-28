@@ -58,6 +58,6 @@ In the repository, open **Settings → Pages** and set the source to **Deploy fr
 
 The site should be available at:
 
-https://jahid10s.github.io/NenoFolio/
+https://nenofolio.pages.dev/
 
 GitHub Pages is static hosting. To add or replace portfolio media, upload the files to the repository and update `script.js`. There is no visitor-facing server upload panel.
