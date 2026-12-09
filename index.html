@@ -4,14 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#030503">
-  <meta name="description" content="Nenofolio is the creative portfolio of a video editor and visual creator.">
+  <meta name="description" content="Nenofolio is a creative portfolio showcasing video editing, AMV and anime edits, motion design, and visual design projects.">
+  <link rel="canonical" href="https://nenofolio.pages.dev/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nenofolio">
+  <meta property="og:title" content="Nenofolio | Video Editing, AMV &amp; Motion Design Portfolio">
+  <meta property="og:description" content="A creative portfolio showcasing video editing, AMV and anime edits, motion design, and visual design.">
+  <meta property="og:url" content="https://nenofolio.pages.dev/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Nenofolio | Video Editing, AMV &amp; Motion Design Portfolio">
+  <meta name="twitter:description" content="A creative portfolio showcasing video editing, AMV and anime edits, motion design, and visual design.">
   <meta name="google-site-verification" content="IqlbCM2LVSRuRsJQzCMMpDTcApglEZQtaAg13B8I0-c" />
-  <title>Nenofolio | Creative Portfolio</title>
+  <title>Nenofolio | Video Editing, AMV &amp; Motion Design Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/nenofolio-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://nenofolio.pages.dev/#website",
+    "url": "https://nenofolio.pages.dev/",
+    "name": "Nenofolio",
+    "description": "Creative portfolio showcasing video editing, AMV and anime edits, motion design, and visual design.",
+    "inLanguage": "en"
+  }
+  </script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -98,13 +119,7 @@
       <div class="filter-row" id="galleryFilters" aria-label="Filter projects">
         <button class="filter-button active" type="button" data-filter="all">All work</button>
       </div>
-      <div class="video-grid" id="videoGallery">
-        <div class="empty-state">
-          <span class="empty-icon">＋</span>
-          <h3>Your next project goes here.</h3>
-          <p>Add MP4 or WebM videos in the assets folder, then list them in <code>script.js</code>.</p>
-        </div>
-      </div>
+      <div class="video-grid" id="videoGallery"></div>
     </section>
 
     <section class="showcase-section" id="showcase">
@@ -116,13 +131,7 @@
           </div>
           <p class="section-note">YouTube videos and vertical Instagram Reels can appear here as embedded previews.</p>
         </div>
-        <div class="embed-grid" id="embedGallery">
-          <div class="embed-empty">
-            <div class="embed-empty-icon">▶</div>
-            <h3>Connect your platforms.</h3>
-            <p>Add YouTube or Instagram links to the embeds list in <code>script.js</code>.</p>
-          </div>
-        </div>
+        <div class="embed-grid" id="embedGallery"></div>
       </div>
     </section>
 
