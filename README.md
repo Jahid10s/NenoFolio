@@ -1,6 +1,6 @@
 # Nenofolio
 
-A responsive, static creative portfolio for GitHub Pages. The visual theme uses a light background with neon-green accents.
+A responsive, static creative portfolio hosted on Cloudflare Pages. The visual theme uses a light background with neon-green accents.
 
 ## Features
 
@@ -52,12 +52,10 @@ ambientAudio: "assets/audio/ambient.mp3"
 
 Ambient audio never starts automatically. Visitors must press the audio control. No click SFX are included.
 
-## Publish with GitHub Pages
+## Deployment
 
-In the repository, open **Settings → Pages** and set the source to **Deploy from a branch**, choose **main** and **/(root)**, then save.
+The site is hosted on Cloudflare Pages and deploys from the `main` branch. After pushing changes to GitHub, Cloudflare Pages builds and publishes the updated static site.
 
-The site should be available at:
+Production URL: https://nenofolio.pages.dev/
 
-https://nenofolio.pages.dev/
-
-GitHub Pages is static hosting. To add or replace portfolio media, upload the files to the repository and update `script.js`. There is no visitor-facing server upload panel.
+To add or replace portfolio media, upload the files to the repository and update `script.js`. There is no visitor-facing server upload panel.
