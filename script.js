@@ -86,8 +86,8 @@ function renderVideos(items, selectedCategory = "all") {
     const empty = makeElement("div", "empty-state");
     empty.append(
       makeElement("span", "empty-icon", "＋"),
-      makeElement("h3", "", items.length ? "No projects in this category yet." : "Your next project goes here."),
-      makeElement("p", "", items.length ? "Choose another filter to see more work." : "Add MP4 or WebM videos in the assets folder, then list them in script.js.")
+      makeElement("h3", "", items.length ? "No projects in this category yet." : "New projects are on the way."),
+      makeElement("p", "", items.length ? "Choose another filter to see more work." : "Check back soon for new creative work.")
     );
     gallery.append(empty);
     return;
@@ -228,7 +228,7 @@ function renderEmbeds(items) {
 
   if (!embedGallery.children.length) {
     const empty = makeElement("div", "embed-empty");
-    empty.append(makeElement("h3", "", "No valid embeds found."), makeElement("p", "", "Check the YouTube or Instagram URLs in script.js."));
+    empty.append(makeElement("h3", "", "No previews are available right now."), makeElement("p", "", "Please check back later for new featured content."));
     embedGallery.append(empty);
   }
 }
